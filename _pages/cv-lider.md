@@ -50,6 +50,8 @@ Su trayectoria incluye docencia en distintas instituciones de educación superio
 - Participación en iniciativas de docencia y análisis de resultados de evaluación docente.
 - Experiencia en asignaturas de ingeniería eléctrica, inteligencia computacional, robótica y áreas relacionadas con inteligencia artificial.
 
+<div markdown="1" class="print-keep">
+
 ### Tech4MEDICS Lab
 **Colaboración en coordinación y gestión documental** | 2025–actualidad
 
@@ -57,6 +59,8 @@ Su trayectoria incluye docencia en distintas instituciones de educación superio
 - Elaboración de actas y sistematización de acuerdos y compromisos.
 - Organización de información y documentación mediante herramientas digitales.
 - Seguimiento de actividades y apoyo a la coordinación entre integrantes del equipo.
+
+</div>
 
 ### Iniciativas de docencia y experiencia universitaria
 **Participación en iniciativas académicas** | 2021–2026
@@ -101,6 +105,8 @@ Su trayectoria incluye docencia en distintas instituciones de educación superio
 - Participación en actividades de investigación y desarrollo tecnológico.
 - Aplicación de técnicas de procesamiento de datos, reconocimiento de patrones y análisis computacional.
 
+<div markdown="1" class="print-keep">
+
 ## Experiencia en docencia universitaria
 
 **Trayectoria docente universitaria: 2005–actualidad**
@@ -117,6 +123,8 @@ Su trayectoria incluye docencia en distintas instituciones de educación superio
 - Universidad Andrés Bello.
 - Universidad del Desarrollo.
 - Universidad Santo Tomás — hasta julio de 2026.
+
+</div>
 
 ## Evaluación académica y supervisión de estudiantes
 

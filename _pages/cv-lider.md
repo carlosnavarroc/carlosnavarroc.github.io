@@ -151,7 +151,7 @@ Universidad de Chile | 2010
 
 **Español:** nativo.
 
-**Inglés:** [indicar nivel real y certificación, si corresponde].
+**Inglés:** comprensión lectora y expresión escrita avanzada; comprensión auditiva y expresión oral intermedia.
 
 ## Publicaciones y contribuciones seleccionadas
 

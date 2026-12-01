@@ -106,3 +106,34 @@ h4 {
     text-align: center !important;
   }
 }
+
+
+.page__content {
+  p:not([align="center"]),
+  li {
+    text-align: justify !important;
+    text-justify: inter-word;
+    hyphens: none;
+    -webkit-hyphens: none;
+    -ms-hyphens: none;
+    word-break: normal;
+    overflow-wrap: normal;
+  }
+
+  p[align="center"] {
+    text-align: center !important;
+  }
+}
+
+/* Ajustes para impresión del CV */
+@media print {
+  h2, h3, h4 {
+    break-after: avoid-page;
+    page-break-after: avoid;
+  }
+
+  p, li {
+    break-inside: avoid;
+    page-break-inside: avoid;
+  }
+}

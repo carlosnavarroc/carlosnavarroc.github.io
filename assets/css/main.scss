@@ -136,4 +136,9 @@ h4 {
     break-inside: avoid;
     page-break-inside: avoid;
   }
+
+  .print-keep {
+    break-inside: avoid !important;
+    page-break-inside: avoid !important;
+  }
 }

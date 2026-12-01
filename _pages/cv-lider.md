@@ -162,9 +162,11 @@ Universidad de Chile | 2010
 
 **Inglés:** comprensión lectora y expresión escrita avanzada; comprensión auditiva y expresión oral intermedia.
 
+<div markdown="1" class="print-keep">
 ## Publicaciones y contribuciones seleccionadas
 
 - *Cochlear dysfunction as an early biomarker of cognitive decline in normal hearing and mild hearing loss*. Alzheimer's & Dementia, 2024.
 - *VolumePeeler*. BMC Bioinformatics, 2023.
 - *3D Nuclei Segmentation through Deep Learning*. IEEE Conference on Artificial Intelligence, 2023.
 - Otras publicaciones y contribuciones disponibles en [ORCID](https://orcid.org/0000-0001-9140-9095).
+</div>

@@ -1,15 +1,27 @@
-# CARLOS FELIPE NAVARRO CLAVERÍA
-
-**Ingeniero Civil Electricista | Doctor en Ingeniería Eléctrica**  
-Gestión académica · Coordinación institucional · Docencia universitaria · Mejora de procesos
-
-Correo: carlosnavarroc@uchile.cl  
-Sitio web: https://carlosnavarroc.github.io  
-LinkedIn: https://linkedin.com/in/carlosnavarroclaveria
-
+---
+layout: resume
+permalink: /cv-lider/
+author_profile: false
 ---
 
-## PERFIL PROFESIONAL
+<div class="resume-header">
+
+<h1>CARLOS FELIPE NAVARRO CLAVERÍA</h1>
+
+<p>Ingeniero Civil Electricista · Doctor en Ingeniería Eléctrica</p>
+
+<p>Gestión académica · Coordinación institucional · Docencia universitaria · Mejora de procesos</p>
+
+<p>
+<a href="mailto:carlosnavarroc@uchile.cl">carlosnavarroc@uchile.cl</a> ·
+<a href="https://carlosnavarroc.github.io">carlosnavarroc.github.io</a> ·
+<a href="https://linkedin.com/in/carlosnavarroclaveria">LinkedIn</a> ·
+<a href="https://orcid.org/0000-0001-9140-9095">ORCID</a>
+</p>
+
+</div>
+
+## Perfil profesional
 
 Ingeniero Civil Electricista y Doctor en Ingeniería Eléctrica por la Universidad de Chile, con más de 15 años de experiencia profesional y trayectoria en docencia universitaria, investigación aplicada y desarrollo de soluciones tecnológicas en equipos interdisciplinarios.
 
@@ -17,7 +29,7 @@ Cuenta con experiencia en coordinación de actividades académicas y docentes, o
 
 Su trayectoria incluye docencia en distintas instituciones de educación superior, participación en procesos de evaluación académica, análisis de resultados docentes y colaboración en iniciativas de mejora de la experiencia universitaria. Complementa esta experiencia con formación doctoral y competencias en análisis de datos, herramientas digitales y desarrollo de soluciones tecnológicas.
 
-## ÁREAS DE EXPERIENCIA Y COMPETENCIAS
+## Áreas de experiencia y competencias
 
 - **Coordinación académica:** organización de actividades docentes, coordinación de profesores y ayudantes, planificación de evaluaciones y seguimiento de actividades de asignaturas.
 - **Gestión y seguimiento:** organización de reuniones, elaboración de actas, registro de acuerdos y seguimiento de compromisos.
@@ -27,7 +39,7 @@ Su trayectoria incluye docencia en distintas instituciones de educación superio
 - **Innovación educativa:** incorporación de herramientas digitales y desarrollo de iniciativas de apoyo a la docencia y experiencia estudiantil.
 - **Análisis y resolución de problemas:** análisis de información, evaluación de alternativas y desarrollo de soluciones basadas en evidencia.
 
-## EXPERIENCIA EN COORDINACIÓN Y GESTIÓN ACADÉMICA
+## Experiencia en coordinación y gestión académica
 
 ### Universidad de Chile — Departamento de Ingeniería Eléctrica
 **Docente y colaborador en actividades académicas** | 2021–2026
@@ -39,7 +51,7 @@ Su trayectoria incluye docencia en distintas instituciones de educación superio
 - Experiencia en asignaturas de ingeniería eléctrica, inteligencia computacional, robótica y áreas relacionadas con inteligencia artificial.
 
 ### Tech4MEDICS Lab
-**Colaboración en coordinación y gestión documental** | 2025–actualidad [confirmar vigencia]
+**Colaboración en coordinación y gestión documental** | 2025–actualidad
 
 - Colaboración en la organización y documentación de reuniones de trabajo.
 - Elaboración de actas y sistematización de acuerdos y compromisos.
@@ -59,7 +71,7 @@ Su trayectoria incluye docencia en distintas instituciones de educación superio
 - Colaboración en la organización y coordinación de actividades académicas y científicas.
 - Participación como evaluador en instancias académicas de proyectos de estudiantes de posgrado.
 
-## EXPERIENCIA PROFESIONAL
+## Experiencia profesional
 
 ### Universidad de Chile — Facultad de Medicina
 **Investigador posdoctoral** | Septiembre 2019–diciembre 2024
@@ -69,7 +81,7 @@ Su trayectoria incluye docencia en distintas instituciones de educación superio
 - Análisis de datos, diseño de metodologías y desarrollo de herramientas computacionales.
 - Participación en actividades de investigación vinculadas a salud, audición y evaluación cognitiva.
 
-**Científico de datos / Desarrollo de software, proyecto AudioBrain** | Enero–agosto 2025
+**Científico de datos y desarrollador de software — Proyecto AudioBrain** | Enero–agosto 2025
 
 - Desarrollo de herramientas para procesamiento y clasificación automatizada de información clínica y audiológica.
 - Implementación de flujos de procesamiento de documentos y estructuración de información.
@@ -88,7 +100,7 @@ Su trayectoria incluye docencia en distintas instituciones de educación superio
 - Participación en actividades de investigación y desarrollo tecnológico.
 - Aplicación de técnicas de procesamiento de datos, reconocimiento de patrones y análisis computacional.
 
-## EXPERIENCIA EN DOCENCIA UNIVERSITARIA
+## Experiencia en docencia universitaria
 
 **Trayectoria docente universitaria: 2005–actualidad**
 
@@ -105,14 +117,14 @@ Su trayectoria incluye docencia en distintas instituciones de educación superio
 - Universidad del Desarrollo.
 - Universidad Santo Tomás — hasta julio de 2026.
 
-## EVALUACIÓN ACADÉMICA Y SUPERVISIÓN DE ESTUDIANTES
+## Evaluación académica y supervisión de estudiantes
 
 - Participación como evaluador experto de proyectos de estudiantes del Magíster en Data Science de la Universidad del Desarrollo, en áreas relacionadas con Big Data y Cloud Computing.
 - Dirección de trabajos de titulación en ingeniería e inteligencia artificial, incluyendo un proyecto de desarrollo de métodos automatizados para evaluar criterios de posicionamiento en mamografías.
 - Participación en comités y actividades de evaluación académica.
 - Revisión de trabajos científicos y participación como revisor en instancias académicas.
 
-## FORMACIÓN ACADÉMICA
+## Formación académica
 
 **Doctor en Ingeniería Eléctrica**  
 Universidad de Chile | 2020
@@ -123,7 +135,7 @@ Universidad de Chile | 2019
 **Ingeniero Civil Electricista**  
 Universidad de Chile | 2010
 
-## HERRAMIENTAS DIGITALES Y PLATAFORMAS
+## Herramientas digitales y plataformas
 
 **Gestión académica y docencia:** U-Cursos, Canvas y Moodle.
 
@@ -135,14 +147,15 @@ Universidad de Chile | 2010
 
 **Herramientas de desarrollo y análisis:** PyTorch, TensorFlow, scikit-learn y OpenCV.
 
-## IDIOMAS
+## Idiomas
 
-**Español:** nativo.  
-**Inglés:** [indicar nivel real y si cuenta con certificación].
+**Español:** nativo.
 
-## PUBLICACIONES Y CONTRIBUCIONES SELECCIONADAS
+**Inglés:** [indicar nivel real y certificación, si corresponde].
+
+## Publicaciones y contribuciones seleccionadas
 
 - *Cochlear dysfunction as an early biomarker of cognitive decline in normal hearing and mild hearing loss*. Alzheimer's & Dementia, 2024.
 - *VolumePeeler*. BMC Bioinformatics, 2023.
 - *3D Nuclei Segmentation through Deep Learning*. IEEE Conference on Artificial Intelligence, 2023.
-- Otras publicaciones y contribuciones disponibles en ORCID: https://orcid.org/0000-0001-9140-9095
+- Otras publicaciones y contribuciones disponibles en [ORCID](https://orcid.org/0000-0001-9140-9095).

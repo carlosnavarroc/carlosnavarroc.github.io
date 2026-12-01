@@ -81,7 +81,7 @@ Su trayectoria incluye docencia en distintas instituciones de educación superio
 - Análisis de datos, diseño de metodologías y desarrollo de herramientas computacionales.
 - Participación en actividades de investigación vinculadas a salud, audición y evaluación cognitiva.
 
-**Científico de datos y desarrollador de software — Proyecto AudioBrain** | Enero–agosto 2025
+**Científico de datos y desarrollador de software, Proyecto AudioBrain** | Enero–agosto 2025
 
 - Desarrollo de herramientas para procesamiento y clasificación automatizada de información clínica y audiológica.
 - Implementación de flujos de procesamiento de documentos y estructuración de información.

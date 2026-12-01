@@ -45,7 +45,7 @@ Su trayectoria incluye docencia en distintas instituciones de educación superio
 **Docente y colaborador en actividades académicas** | 2021–2026
 
 - Desarrollo de actividades docentes en asignaturas de pregrado, incluyendo planificación de contenidos, organización de evaluaciones y coordinación de actividades prácticas.
-- Coordinación del trabajo académico con profesores colaboradores y ayudantes en asignaturas y laboratorios.
+- Coordinación de actividades docentes con profesores colaboradores y ayudantes en asignaturas y laboratorios.
 - Organización y seguimiento de actividades docentes, evaluaciones y entregas académicas.
 - Participación en iniciativas de docencia y análisis de resultados de evaluación docente.
 - Experiencia en asignaturas de ingeniería eléctrica, inteligencia computacional, robótica y áreas relacionadas con inteligencia artificial.
@@ -106,7 +106,7 @@ Su trayectoria incluye docencia en distintas instituciones de educación superio
 **Trayectoria docente universitaria: 2005–actualidad**
 
 - Más de 80 instancias de docencia universitaria.
-- Más de 2.650 estudiantes participantes en actividades formativas.
+- Más de 2.650 estudiantes en actividades formativas.
 - Experiencia en asignaturas de pregrado y posgrado en ingeniería eléctrica, procesamiento de señales, inteligencia artificial, aprendizaje automático, visión por computador y análisis de datos.
 - Planificación de clases, desarrollo de material docente, diseño de actividades prácticas y elaboración de instrumentos de evaluación.
 - Supervisión y orientación de estudiantes en proyectos de ingeniería e investigación aplicada.

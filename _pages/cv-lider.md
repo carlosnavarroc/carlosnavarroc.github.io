@@ -82,7 +82,7 @@ Su trayectoria incluye docencia en distintas instituciones de educación superio
 - Participación en actividades de investigación vinculadas a salud, audición y evaluación cognitiva.
 
 ### Proyecto AudioBrain — Universidad de Chile
-**Desarrollador de software** | Enero–agosto 2025
+**Desarrollador de software** | Enero 2025 –diciembre 2026
 
 - Desarrollo de herramientas para procesamiento y clasificación automatizada de información clínica y audiológica.
 - Implementación de flujos de procesamiento de documentos y estructuración de información.

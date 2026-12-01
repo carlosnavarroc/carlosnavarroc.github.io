@@ -56,7 +56,7 @@ Su trayectoria incluye docencia en distintas instituciones de educación superio
 **Colaboración en coordinación y gestión documental** | 2025–actualidad
 
 - Colaboración en la organización y documentación de reuniones de trabajo.
-- Elaboración de actas y sistematización de acuerdos y compromisos.
+- Elaboración de actas y sistematización de acuerdos y compromisos. 
 - Organización de información y documentación mediante herramientas digitales.
 - Seguimiento de actividades y apoyo a la coordinación entre integrantes del equipo.
 
@@ -67,7 +67,7 @@ Su trayectoria incluye docencia en distintas instituciones de educación superio
 
 - Participación en Campus Beauchef Virtual, iniciativa orientada a generar un entorno virtual de interacción y apoyo a la comunidad universitaria durante el período de educación remota.
 - Participación en procesos de análisis de encuestas docentes de distintas instituciones de educación superior, considerando resultados cuantitativos y observaciones cualitativas.
-- Colaboración en la identificación de oportunidades de mejora en actividades y experiencias de enseñanza-aprendizaje.
+- Colaboración en la identificación de oportunidades de mejora en actividades de enseñanza-aprendizaje.
 
 ### Participación institucional y académica
 

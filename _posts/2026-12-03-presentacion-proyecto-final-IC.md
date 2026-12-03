@@ -14,9 +14,13 @@ excerpt: 'Estudiantes del Laboratorio de Inteligencia Computacional y Robótica 
 Una vez más, tuve la oportunidad de participar en las presentaciones finales del curso <em>Laboratorio de Inteligencia Computacional y Robótica</em>, que dicto junto a Martín Adams en el Departamento de Ingeniería Eléctrica de la Universidad de Chile. Esta asignatura, dirigida a estudiantes de último año de la carrera, busca acercarlos a herramientas y metodologías actuales de inteligencia artificial mediante el desarrollo de proyectos prácticos.
 </div>
 
+<br>
+
 <div style="text-align: justify;">
 Durante este semestre, el proyecto principal consistió en abordar dos problemas clásicos de visión por computador mediante modelos de lenguaje multimodales: OCR (reconocimiento óptico de caracteres) e <em>Image Captioning</em>, que corresponde a la generación automática de descripciones textuales a partir de imágenes. Para ello, los estudiantes trabajaron con una base de datos especialmente preparada para el curso, instalando, evaluando y comparando distintos modelos, tanto en su capacidad para extraer información textual como para interpretar el contenido visual de las imágenes.
 </div>
+
+<br>
 
 <div style="text-align: justify;">
 A través de este trabajo, los grupos pudieron experimentar con distintas arquitecturas y modelos disponibles, analizar sus resultados y comparar sus capacidades frente a problemas concretos. Más allá de las métricas obtenidas, uno de los objetivos fue que los estudiantes pudieran comprender las posibilidades y limitaciones de estas herramientas, así como los desafíos que implica incorporarlas en sistemas de visión por computador.

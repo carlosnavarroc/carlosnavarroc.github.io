@@ -31,6 +31,7 @@ excerpt: 'Resumen de los proyectos desarrollados por estudiantes del curso Labor
 
 <div style="text-align: justify;">Finalmente, varios proyectos exploraron aplicaciones de inteligencia artificial y Deep Learning. Entre ellos destacaron un sistema de separación de pistas de audio basado en aprendizaje profundo, una experiencia de generación y reconocimiento de dibujos realizados a mano y un detector de crisis epilépticas en señales electroencefalográficas (EEG), implementado mediante una red neuronal convolucional unidimensional (1D-CNN). Estos trabajos muestran cómo herramientas actuales de inteligencia artificial pueden incorporarse en proyectos de ingeniería, incluso en aplicaciones vinculadas al análisis de señales biomédicas.</div>
 
+<br>
 
 <p align="center">
   <img src="https://github.com/user-attachments/assets/3077d42f-ea4e-4bbb-8ef5-ecbf73ec7228" alt="Resumen de los distintos proyectos presentados por los estudiantes">
@@ -40,5 +41,5 @@ excerpt: 'Resumen de los proyectos desarrollados por estudiantes del curso Labor
   <em>Figura 1: Resumen de los distintos proyectos presentados por los estudiantes.</em>
 </p>
 
-<br>
+
 <div style="text-align: justify;">Ha sido muy gratificante observar la diversidad de propuestas y el trabajo realizado por los estudiantes durante el semestre. Las distintas jornadas de presentación permitieron conocer no solo los resultados alcanzados, sino también los desafíos de diseño, implementación y validación que enfrentaron los grupos. Más allá de las áreas específicas de cada proyecto, estas experiencias representan una oportunidad para integrar conocimientos adquiridos durante la carrera, desarrollar soluciones concretas y fortalecer habilidades de comunicación y presentación técnica. Felicitaciones a todos por el trabajo y el compromiso demostrados durante el semestre.</div>

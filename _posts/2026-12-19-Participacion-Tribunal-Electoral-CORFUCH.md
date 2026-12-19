@@ -28,6 +28,17 @@ El proceso concluyó con la Resolución N.º 4, mediante la cual el Tribunal dec
 
 Mi participación en la sesión pública de proclamación incluyó dar cuenta formal del desarrollo del proceso ante las socias, socios e invitados presentes, además de participar en la entrega de las piochas institucionales a las quince personas proclamadas.
 
+
+
+
+<p align="center">
+  <img width="800" height="600" alt="DSCN1460_resized" src="https://github.com/user-attachments/assets/ca1ea925-1598-44e6-9529-b4443c43fbd2" />
+</p>
+<p align="center">
+  <em>Figura 1: Como Vocal del Tribunal Electoral, tuve la responsabilidad de dar cuenta del proceso eleccionario y participar en la entrega de las piochas a las nuevas autoridades.
+</em>
+</p>
+
 ## El valor de los procedimientos y la trazabilidad
 
 Más allá del resultado, una de las principales enseñanzas de esta experiencia está relacionada con la importancia de los procedimientos institucionales.

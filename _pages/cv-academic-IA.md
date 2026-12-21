@@ -72,7 +72,7 @@ January – December 2018
 
 - Applied research and engineering collaboration involving computational methods and technology development.
 
-\<div class="page-break">\</div>
+<div class="page-break">\</div>
 
 ---
 

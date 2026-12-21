@@ -84,7 +84,6 @@ February – December 2018
 
 Selected output: [Wireless Slope Monitoring — MPES 2019](https://carlosnavarroc.github.io/publication/2019-11-30-wireless-slope-monitoring/).
 
-<div class="page-break"></div>
 
 ---
 

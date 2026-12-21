@@ -40,6 +40,21 @@ University lecturer with extensive experience in undergraduate engineering educa
 
 ---
 
+## University Teaching Experience
+
+**University lecturer since 2005; instructor of record and course leader since 2015.**
+
+- More than 80 undergraduate and graduate course offerings.
+- More than 2,650 students taught across undergraduate and graduate courses.
+- Teaching experience at Universidad de Chile, Universidad Andrés Bello, Universidad Santo Tomás, and Universidad del Desarrollo.
+- Teaching areas: Electrical Engineering, Signal Processing, Machine Learning, Computer Vision, Computational Intelligence, and Artificial Intelligence.
+- Supervision and academic guidance of undergraduate research projects and thesis students.
+- Development of practical learning activities integrating computational tools, engineering methods, and applied AI.
+
+Further information: [Teaching Portfolio](https://carlosnavarroc.github.io/teaching/).
+
+---
+
 ## Education
 
 **PhD in Electrical Engineering** — University of Chile (2020)
@@ -86,22 +101,6 @@ February – December 2018
 
 Selected output: [Wireless Slope Monitoring — MPES 2019](https://carlosnavarroc.github.io/publication/2019-11-30-wireless-slope-monitoring/).
 
-
-
----
-
-## University Teaching Experience
-
-**University lecturer since 2005; instructor of record and course leader since 2015.**
-
-- More than 80 undergraduate and graduate course offerings.
-- More than 2,650 students taught across undergraduate and graduate courses.
-- Teaching experience at Universidad de Chile, Universidad Andrés Bello, Universidad Santo Tomás, and Universidad del Desarrollo.
-- Teaching areas: Electrical Engineering, Signal Processing, Machine Learning, Computer Vision, Computational Intelligence, and Artificial Intelligence.
-- Supervision and academic guidance of undergraduate research projects and thesis students.
-- Development of practical learning activities integrating computational tools, engineering methods, and applied AI.
-
-Further information: [Teaching Portfolio](https://carlosnavarroc.github.io/teaching/).
 
 ---
 

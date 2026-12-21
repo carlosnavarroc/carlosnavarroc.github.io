@@ -67,6 +67,8 @@ September 2019 – December 2026
 - Participation in interdisciplinary research projects involving biomedical data analysis and computational methods.
 - Development and validation of research-oriented software solutions.
 
+<div class="page-break"></div>
+
 ### Applied Research Engineer — University of Chile, Faculty of Physical and Mathematical Sciences
 
 2009 – August 2016

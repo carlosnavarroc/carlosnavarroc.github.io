@@ -50,7 +50,7 @@ Full publication list: [https://carlosnavarroc.github.io/publications/](https://
 
 ### Data Scientist / Applied AI Researcher — University of Chile, Faculty of Medicine
 
-September 2019 – August 2025
+September 2019 – December 2026
 
 - Research and development of AI systems for neuroscience and biomedical engineering.
 - Machine learning approaches applied to EEG, physiological signals, and medical imaging.

@@ -68,7 +68,7 @@ Doctoral Research: Multiscale Feature Systems for Image Classification.
 Undergraduate Research: Iris Detection Using Particle Swarm Optimization.
 
 ---
-
+<div class="page-break"></div>
 ## Academic & Professional Experience
 
 ### Data Scientist / Applied AI Researcher — University of Chile, Faculty of Medicine

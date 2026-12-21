@@ -1,0 +1,124 @@
+---
+layout: resume
+permalink: /cv-academic/
+author_profile: false
+---
+
+<div class="resume-header">
+
+<h1>CARLOS FELIPE NAVARRO CLAVERIA\</h1>
+
+<p>Senior AI Engineer · Computer Vision · Applied Artificial Intelligence · PhD\</p>
+
+<p> \<a href="mailto\:carlosnavarroc\@uchile.cl">carlosnavarroc\@uchile.cl\</a> · \<a href="[https://carlosnavarroc.github.io](https://carlosnavarroc.github.io)">carlosnavarroc.github.io\</a> · \<a href="[https://linkedin.com/in/carlosnavarroclaveria](https://linkedin.com/in/carlosnavarroclaveria)">LinkedIn\</a> · \<a href="[https://github.com/carlosnavarroc](https://github.com/carlosnavarroc)">GitHub\</a> \</p>
+
+</div>
+
+---
+
+## Professional Profile
+
+Electrical Engineer and PhD in Electrical Engineering with 15+ years of experience in applied research, artificial intelligence, machine learning, and computer vision. Experienced in developing AI-based systems and scientific software for biomedical engineering, healthcare, neuroscience, and interdisciplinary applications.
+
+University lecturer with extensive experience in undergraduate engineering education, course development, and supervision of student research projects. Combines engineering practice, applied AI research, and academic teaching, with a focus on translating computational methods into practical solutions.
+
+---
+
+## Core Areas of Expertise
+
+- **Computer Vision:** Deep learning, image segmentation, classification, image analysis, and 3D microscopy.
+- **Machine Learning:** Supervised learning, pattern recognition, feature extraction, and model development.
+- **Biomedical AI:** Medical imaging, biomedical signal processing, and computational methods for healthcare.
+- **AI Engineering:** End-to-end ML pipelines, scientific software development, data processing, and experimental validation.
+- **University Teaching:** Artificial intelligence, machine learning, image processing, and engineering education.
+
+---
+
+## Selected Research & Engineering Contributions
+
+- **3D Biomedical Image Segmentation:** Deep learning approaches for automated nuclei segmentation in microscopy images. IEEE CAI (2023).
+- **3D Image Processing Software:** VolumePeeler, a FIJI plugin for geometric tissue peeling and visualization of volumetric image stacks. BMC Bioinformatics (2023).
+- **Vision Transformers:** RaViTT, a token-based Vision Transformer approach for biomedical image analysis. arXiv (2023).
+- **Biomedical AI and Signal Processing:** Machine learning approaches for identifying early biomarkers of cognitive decline. Alzheimer's & Dementia (2024).
+- **Industrial Computer Vision:** Color-texture pattern classification using global-local feature extraction and SVM ensemble methods. Applied Sciences (2019).
+
+Full publication list: [https://carlosnavarroc.github.io/publications/](https://carlosnavarroc.github.io/publications/)
+
+---
+
+## Academic & Professional Experience
+
+### Data Scientist / Applied AI Researcher — University of Chile, Faculty of Medicine
+
+September 2019 – August 2025
+
+- Research and development of AI systems for neuroscience and biomedical engineering.
+- Machine learning approaches applied to EEG, physiological signals, and medical imaging.
+- Development of scientific software, image processing tools, and deep learning pipelines.
+- Participation in interdisciplinary research projects involving biomedical data analysis and computational methods.
+- Development and validation of research-oriented software solutions.
+
+### Applied Research Engineer — University of Chile
+
+2009 – August 2016
+
+- Applied research in computer vision, image processing, and machine learning.
+- Pattern recognition methods for industrial and biomedical applications.
+- Development of sensing systems, computational methods, and scientific prototypes.
+
+### Applied Research Engineer — CSIRO Chile
+
+January – December 2018
+
+- Applied research and engineering collaboration involving computational methods and technology development.
+
+\<div class="page-break">\</div>
+
+---
+
+## Education
+
+**PhD in Electrical Engineering** — University of Chile (2020)
+
+**Diploma in Electrophysiology Technology** — University of Chile (2019)
+
+**Electrical Engineer** — University of Chile (2010)
+
+---
+
+## University Teaching Experience
+
+**University lecturer since 2005.**
+
+- Instructor of record and course leader since 2015.
+- More than 80 undergraduate and graduate course offerings.
+- Experience teaching engineering, electrical circuits, signal processing, machine learning, computer vision, and artificial intelligence.
+- Teaching experience across undergraduate and graduate engineering programs.
+- Supervision and academic guidance of undergraduate research projects and thesis students.
+- Development of practical learning activities integrating computational tools, engineering methods, and applied AI.
+
+---
+
+## Technical Skills
+
+**Programming:** Python · R · MATLAB
+
+**AI & Machine Learning:** PyTorch · TensorFlow · Scikit-learn
+
+**Computer Vision:** OpenCV · FIJI/ImageJ · Image Processing · Deep Learning · 3D Image Analysis
+
+**Engineering:** Scientific Computing · ML Pipelines · Pattern Recognition · Biomedical Signal Processing
+
+---
+
+## Academic & Professional Activities
+
+Peer Reviewer (ISICS 2024) · Thesis Committee Member · Undergraduate Research Supervision · Speaker at Artificial Intelligence and Biomedical Engineering Research Events
+
+---
+
+## Portfolio
+
+Research · Publications · Teaching · Academic Activities · Professional Timeline
+
+[https://carlosnavarroc.github.io](https://carlosnavarroc.github.io)

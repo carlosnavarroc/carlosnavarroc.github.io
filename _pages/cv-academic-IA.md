@@ -36,11 +36,11 @@ University lecturer with extensive experience in undergraduate engineering educa
 
 ## Selected Research & Engineering Contributions
 
-- **3D Biomedical Image Segmentation:** Deep learning approaches for automated nuclei segmentation in microscopy images. IEEE CAI (2023).
-- **3D Image Processing Software:** VolumePeeler, a FIJI plugin for geometric tissue peeling and visualization of volumetric image stacks. BMC Bioinformatics (2023).
-- **Vision Transformers:** RaViTT, a token-based Vision Transformer approach for biomedical image analysis. arXiv (2023).
-- **Biomedical AI and Signal Processing:** Machine learning approaches for identifying early biomarkers of cognitive decline. Alzheimer's & Dementia (2024).
-- **Industrial Computer Vision:** Color-texture pattern classification using global-local feature extraction and SVM ensemble methods. Applied Sciences (2019).
+- **3D Biomedical Image Segmentation:** [Deep learning approaches for automated nuclei segmentation in microscopy images. IEEE CAI (2023)](https://doi.org/10.1109/CAI.2023.10195067).
+- **3D Image Processing Software:** [VolumePeeler, a FIJI plugin for geometric tissue peeling and visualization of volumetric image stacks. BMC Bioinformatics (2023).](https://doi.org/10.1186/s12859-023-05403-z)
+- **Vision Transformers:** [RaViTT, a token-based Vision Transformer approach for biomedical image analysis. arXiv (2023).](https://doi.org/10.1186/s12859-023-05403-z)
+- **Biomedical AI and Signal Processing:** [Machine learning approaches for identifying early biomarkers of cognitive decline. Alzheimer's & Dementia (2024).](https://doi.org/10.1002/dad2.12467)
+- **Industrial Computer Vision:** [Color-texture pattern classification using global-local feature extraction and SVM ensemble methods. Applied Sciences (2019).](https://doi.org/10.3390/app9122553)
 
 Full publication list: [https://carlosnavarroc.github.io/publications/](https://carlosnavarroc.github.io/publications/)
 
@@ -116,9 +116,8 @@ January – December 2018
 Peer Reviewer (ISICS 2024) · Thesis Committee Member · Undergraduate Research Supervision · Speaker at Artificial Intelligence and Biomedical Engineering Research Events
 
 ---
-
 ## Portfolio
 
-Research · Publications · Teaching · Academic Activities · Professional Timeline
+[Research](https://carlosnavarroc.github.io/research/) · [Publications](https://carlosnavarroc.github.io/publications/) · [Teaching](https://carlosnavarroc.github.io/teaching/) · [Academic Activities](https://carlosnavarroc.github.io/academic-activities/) · [Professional Timeline](https://carlosnavarroc.github.io/logbook/)
 
 [https://carlosnavarroc.github.io](https://carlosnavarroc.github.io)

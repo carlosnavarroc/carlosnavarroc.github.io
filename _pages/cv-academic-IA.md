@@ -55,20 +55,6 @@ Further information: [Teaching Portfolio](https://carlosnavarroc.github.io/teach
 
 ---
 
-## Education
-
-**PhD in Electrical Engineering** — University of Chile (2020)
-
-Doctoral Research: Multiscale Feature Systems for Image Classification.
-
-**Diploma in Electrophysiology Technology** — University of Chile (2019)
-
-**Electrical Engineer** — University of Chile (2010)
-
-Undergraduate Research: Iris Detection Using Particle Swarm Optimization.
-
----
-<div class="page-break"></div>
 ## Academic & Professional Experience
 
 ### Data Scientist / Applied AI Researcher — University of Chile, Faculty of Medicine
@@ -100,6 +86,21 @@ February – December 2018
 - Engineering support for wireless monitoring systems in industrial and geotechnical environments.
 
 Selected output: [Wireless Slope Monitoring — MPES 2019](https://carlosnavarroc.github.io/publication/2019-11-30-wireless-slope-monitoring/).
+
+---
+
+## Education
+
+**PhD in Electrical Engineering** — University of Chile (2020)
+
+Doctoral Research: Multiscale Feature Systems for Image Classification.
+
+**Diploma in Electrophysiology Technology** — University of Chile (2019)
+
+**Electrical Engineer** — University of Chile (2010)
+
+Undergraduate Research: Iris Detection Using Particle Swarm Optimization.
+
 
 
 ---

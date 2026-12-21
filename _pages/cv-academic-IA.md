@@ -1,6 +1,6 @@
 ---
 layout: resume
-permalink: /cv-academic/
+permalink: /cv-academic-IA/
 author_profile: false
 ---
 

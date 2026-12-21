@@ -40,18 +40,6 @@ University lecturer with extensive experience in undergraduate engineering educa
 
 ---
 
-## Selected Research & Engineering Contributions
-
-- **3D Biomedical Image Segmentation:** [3D Nuclei Segmentation through Deep Learning — IEEE CAI (2023)](https://doi.org/10.1109/CAI.2023.10195067).
-- **3D Image Processing Software:** [VolumePeeler: A Novel FIJI Plugin for Geometric Tissue Peeling — BMC Bioinformatics (2023)](https://doi.org/10.1186/s12859-023-05403-z).
-- **Vision Transformers:** [RaViTT: Random Vision Transformer Tokens for Biomedical Image Analysis — arXiv (2023)](https://arxiv.org/abs/2306.10959).
-- **Biomedical AI and Signal Processing:** [Cochlear Dysfunction as an Early Biomarker of Cognitive Decline — Alzheimer's & Dementia (2024)](https://doi.org/10.1002/dad2.12467).
-- **Industrial Computer Vision:** [Color–Texture Pattern Classification Using Global–Local Feature Extraction and an SVM Classifier, with Bagging Ensemble Post-Processing — Applied Sciences (2019)](https://doi.org/10.3390/app9153130).
-
-Full publication list: [Publications](https://carlosnavarroc.github.io/publications/).
-
----
-
 ## Education
 
 **PhD in Electrical Engineering** — University of Chile (2020)
@@ -114,6 +102,18 @@ Selected output: [Wireless Slope Monitoring — MPES 2019](https://carlosnavarro
 - Development of practical learning activities integrating computational tools, engineering methods, and applied AI.
 
 Further information: [Teaching Portfolio](https://carlosnavarroc.github.io/teaching/).
+
+---
+
+## Selected Research & Engineering Contributions
+
+- **3D Biomedical Image Segmentation:** [3D Nuclei Segmentation through Deep Learning — IEEE CAI (2023)](https://doi.org/10.1109/CAI.2023.10195067).
+- **3D Image Processing Software:** [VolumePeeler: A Novel FIJI Plugin for Geometric Tissue Peeling — BMC Bioinformatics (2023)](https://doi.org/10.1186/s12859-023-05403-z).
+- **Vision Transformers:** [RaViTT: Random Vision Transformer Tokens for Biomedical Image Analysis — arXiv (2023)](https://arxiv.org/abs/2306.10959).
+- **Biomedical AI and Signal Processing:** [Cochlear Dysfunction as an Early Biomarker of Cognitive Decline — Alzheimer's & Dementia (2024)](https://doi.org/10.1002/dad2.12467).
+- **Industrial Computer Vision:** [Color–Texture Pattern Classification Using Global–Local Feature Extraction and an SVM Classifier, with Bagging Ensemble Post-Processing — Applied Sciences (2019)](https://doi.org/10.3390/app9153130).
+
+Full publication list: [Publications](https://carlosnavarroc.github.io/publications/).
 
 ---
 

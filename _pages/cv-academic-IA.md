@@ -30,6 +30,7 @@ University lecturer with extensive experience in undergraduate engineering educa
 - **Machine Learning:** Supervised learning, pattern recognition, feature extraction, and model development.
 - **Biomedical AI:** Medical imaging, biomedical signal processing, and computational methods for healthcare.
 - **AI Engineering:** End-to-end ML pipelines, scientific software development, data processing, and experimental validation.
+- **Intelligent Sensing and Physical Systems:** Wireless sensing, Bluetooth-based data acquisition, telemetry, sensor integration, and industrial monitoring systems.
 - **University Teaching:** Artificial intelligence, machine learning, image processing, and engineering education.
 
 ---
@@ -38,7 +39,7 @@ University lecturer with extensive experience in undergraduate engineering educa
 
 - **3D Biomedical Image Segmentation:** [Deep learning approaches for automated nuclei segmentation in microscopy images. IEEE CAI (2023)](https://doi.org/10.1109/CAI.2023.10195067).
 - **3D Image Processing Software:** [VolumePeeler, a FIJI plugin for geometric tissue peeling and visualization of volumetric image stacks. BMC Bioinformatics (2023).](https://doi.org/10.1186/s12859-023-05403-z)
-- **Vision Transformers:** [RaViTT, a token-based Vision Transformer approach for biomedical image analysis. arXiv (2023).](https://doi.org/10.1186/s12859-023-05403-z)
+- **Vision Transformers:** [RaViTT, a token-based Vision Transformer approach for biomedical image analysis. arXiv (2023).](https://arxiv.org/abs/2306.10959)
 - **Biomedical AI and Signal Processing:** [Machine learning approaches for identifying early biomarkers of cognitive decline. Alzheimer's & Dementia (2024).](https://doi.org/10.1002/dad2.12467)
 - **Industrial Computer Vision:** [Color-texture pattern classification using global-local feature extraction and SVM ensemble methods. Applied Sciences (2019).](https://doi.org/10.3390/app9122553)
 
@@ -58,29 +59,35 @@ September 2019 – December 2026
 - Participation in interdisciplinary research projects involving biomedical data analysis and computational methods.
 - Development and validation of research-oriented software solutions.
 
-### Applied Research Engineer — University of Chile
-
+### Applied Research Engineer — University of Chile, Faculty of Physical and Mathematical Sciences
 2009 – August 2016
 
-- Applied research in computer vision, image processing, and machine learning.
-- Pattern recognition methods for industrial and biomedical applications.
-- Development of sensing systems, computational methods, and scientific prototypes.
+- Applied research and engineering in computer vision, image processing, and machine learning for industrial applications.
+- Development of image analysis and pattern recognition methods for mining, material characterization, and retail analytics.
+- Design and implementation of computational solutions for industrial data analysis and automated visual inspection.
+
+Selected application areas: Mining Vision and Material Characterization · Computer Vision for Retail Analytics.
 
 ### Applied Research Engineer — CSIRO Chile
+February – December 2018
 
-January – December 2018
+- Development and integration of wireless sensing and telemetry systems for geotechnical and slope monitoring.
+- Implementation of Bluetooth-based sensing solutions, including hardware and software components for data acquisition.
+- Engineering support for wireless monitoring systems in industrial and geotechnical environments.
 
-- Applied research and engineering collaboration involving computational methods and technology development.
+Selected output: [Wireless Slope Monitoring — MPES 2019](https://carlosnavarroc.github.io/publication/2019-11-30-wireless-slope-monitoring/).
 
 ---
 
 ## Education
 
 **PhD in Electrical Engineering** — University of Chile (2020)
+Doctoral Research: Multiscale Feature Systems for Image Classification.
 
 **Diploma in Electrophysiology Technology** — University of Chile (2019)
 
 **Electrical Engineer** — University of Chile (2010)
+Undergraduate Research: Iris Detection Using Particle Swarm Optimization.
 
 ---
 
@@ -90,8 +97,8 @@ January – December 2018
 
 - Instructor of record and course leader since 2015.
 - More than 80 undergraduate and graduate course offerings.
-- Experience teaching engineering, electrical circuits, signal processing, machine learning, computer vision, and artificial intelligence.
-- Teaching experience across undergraduate and graduate engineering programs.
+- Experience teaching at Universidad de Chile, Universidad Andrés Bello, Universidad Santo Tomás, and Universidad del Desarrollo.
+- Teaching areas: Electrical Engineering, Signal Processing, Machine Learning, Computer Vision, Computational Intelligence, and Artificial Intelligence.
 - Supervision and academic guidance of undergraduate research projects and thesis students.
 - Development of practical learning activities integrating computational tools, engineering methods, and applied AI.
 

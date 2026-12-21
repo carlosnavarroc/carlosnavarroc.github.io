@@ -6,11 +6,11 @@ author_profile: false
 
 <div class="resume-header">
 
-<h1>CARLOS FELIPE NAVARRO CLAVERIA\</h1>
+<h1>CARLOS FELIPE NAVARRO CLAVERIA</h1>
 
-<p>Senior AI Engineer · Computer Vision · Applied Artificial Intelligence · PhD\</p>
+<p>Senior AI Engineer · Computer Vision · Applied Artificial Intelligence · PhD</p>
 
-<p> \<a href="mailto\:carlosnavarroc\@uchile.cl">carlosnavarroc\@uchile.cl\</a> · \<a href="[https://carlosnavarroc.github.io](https://carlosnavarroc.github.io)">carlosnavarroc.github.io\</a> · \<a href="[https://linkedin.com/in/carlosnavarroclaveria](https://linkedin.com/in/carlosnavarroclaveria)">LinkedIn\</a> · \<a href="[https://github.com/carlosnavarroc](https://github.com/carlosnavarroc)">GitHub\</a> \</p>
+<p> <a href="mailto\:carlosnavarroc\@uchile.cl">carlosnavarroc@uchile.cl</a> · <a href="[https://carlosnavarroc.github.io](https://carlosnavarroc.github.io)">carlosnavarroc.github.io</a> · <a href="[https://linkedin.com/in/carlosnavarroclaveria](https://linkedin.com/in/carlosnavarroclaveria)">LinkedIn</a> · <a href="[https://github.com/carlosnavarroc](https://github.com/carlosnavarroc)">GitHub</a> </p>
 
 </div>
 

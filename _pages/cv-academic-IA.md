@@ -118,6 +118,6 @@ Peer Reviewer (ISICS 2024) · Thesis Committee Member · Undergraduate Research 
 ---
 ## Portfolio
 
-[Applied AI & Engineering](https://carlosnavarroc.github.io/) · [Publications](https://carlosnavarroc.github.io/publications/) · [Teaching](https://carlosnavarroc.github.io/teaching/) · [Professional Timeline](https://carlosnavarroc.github.io/logbook/)
+[Applied AI & Engineering](https://carlosnavarroc.github.io/applied-ai/) · [Publications](https://carlosnavarroc.github.io/publications/) · [Teaching](https://carlosnavarroc.github.io/teaching/) · [Professional Timeline](https://carlosnavarroc.github.io/logbook/)
 
 [https://carlosnavarroc.github.io](https://carlosnavarroc.github.io)

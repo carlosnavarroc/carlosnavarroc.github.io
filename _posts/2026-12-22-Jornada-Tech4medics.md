@@ -23,7 +23,6 @@ La jornada permitió compartir conocimientos, conocer las herramientas e infraes
 
 <p align="center">
   <img width="1440" height="1440" alt="image" src="https://github.com/user-attachments/assets/8b1a5cc4-c660-4c7f-ba71-481a3c2c54d7" />
- />
 </p>
 <p align="center">
   <em>Figura 1: Gran convocatoria de nuestro grupo Tech4Medics.

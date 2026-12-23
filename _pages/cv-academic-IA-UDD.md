@@ -105,7 +105,7 @@ Selected output: [Wireless Slope Monitoring — MPES 2019](https://carlosnavarro
 
 ## Selected Health Technology & Applied Research Projects
 
-**AudioBrain — FONDEF IDeA I+D, ANID | University of Chile**
+**AudioBrain — FONDEF IDeA I+D, ANID & University of Chile**
 
 Participation in two consecutive stages of technological development:
 

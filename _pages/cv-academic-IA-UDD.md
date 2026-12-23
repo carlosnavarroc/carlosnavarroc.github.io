@@ -62,6 +62,8 @@ University lecturer since 2005, with extensive experience in engineering educati
 
 Advisor and co-advisor of undergraduate research projects at Universidad de Chile, guiding students in the development of engineering solutions for biomedical and technological applications.
 
+<div class="page-break"></div>
+
 **Selected Thesis Supervision**
 
 - **Sperm Morphology Analysis:** Computer vision systems for automated sperm morphology analysis (2026, ongoing).
@@ -101,8 +103,6 @@ February – December 2018
 
 Selected output: [Wireless Slope Monitoring — MPES 2019](https://carlosnavarroc.github.io/publication/2019-11-30-wireless-slope-monitoring/).
 
-<div class="page-break"></div>
-
 ## Selected Health Technology & Applied Research Projects
 
 **AudioBrain — FONDEF IDeA I+D, ANID & University of Chile**
@@ -115,6 +115,7 @@ Participation in two consecutive stages of technological development:
 Additional experience in biomedical signal processing, medical image analysis, 3D biomedical image segmentation, and scientific software development.
 
 ---
+<div class="page-break"></div>
 
 ## Education
 
